@@ -1,0 +1,112 @@
+body {
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.left, .right {
+    position: fixed;
+    height: 100vh;
+    width: 45vw;
+    padding: 2.5vw;
+}
+
+.left {
+    left: 0px;
+    text-align: center;
+}
+
+.logo {
+    background-color: aqua;
+    max-width: 45vw;
+    height: 70vh;
+    margin-top: 5%;
+}
+
+.logoCont {
+    width: 50%;
+    height: 50%;
+    background-color: red;
+}
+
+.right {
+    background-color: #dddddd;
+    right: 0px;
+}
+
+.sv-picker {
+    position: fixed;
+    width: 40vw;
+    height: 40vh;
+    right: 6.5vw;
+    top: 25vh;
+    background-color: hsl(var(--hue), 100%, 50%);
+    cursor: crosshair;
+}
+
+.sv-picker::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, #fff, rgba(255,255,255,0));
+}
+
+.sv-picker::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0,0,0,0), #000);
+}
+
+.sv-cursor {
+    position: absolute;
+    width: 1vw;
+    height: 1vw;
+    box-shadow: 0px 0px 5px 2px gray;
+    border: 3px solid white;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+.hue-picker, .hue-track {
+    position: fixed;
+    width: 2vw;
+    height: 40vh;
+    right: 3.3333333vw;
+    top: 25vh;
+    cursor: crosshair;
+}
+
+.hue-track {
+    right: 2vw;
+    background: linear-gradient(180deg,
+        red 0%,
+        #ff0 17%,
+        #0f0 33%,
+        #0ff 50%,
+        #00f 67%,
+        #f0f 83%,
+        red 100%);
+}
+
+.hue-picker input[type="range"] {
+    display: none;
+}
+
+.hue-thumb {
+    position: absolute;
+    left: 50%;
+    width: 2vw;
+    height: 2vw;
+    border-radius: 50%;
+    border: 5px solid white;
+    transform: translateX(0%);
+}
+
+#hexValue {
+    font-size: 200%;
+    width: 100%;
+    text-align: center;
+    margin-left: 1vw;
+    margin-top: 65vh;
+}

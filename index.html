@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Logo Colour Game</title>
+</head>
+<body>
+    <div class="left">
+        <h1>Logo Colour Game</h1>
+        <p>Match the logo with its original colour</p>
+
+        <div class="logo">
+            <div class="logoCont">
+                <img>
+            </div>
+        </div>
+    </div>
+
+    <div class="right">
+        <div class="color-picker">
+            <div class="sv-picker" id="svPicker">
+                <div class="sv-cursor" id="svCursor"></div>
+            </div>
+            <div class="hue-picker">
+                <div class="hue-track"></div>
+                <div class="hue-thumb" id="hueThumb"></div>
+                <input type="range" id="hueRange" min="0" max="360" value="145">
+            </div>
+            <h1 id="hexValue">#28a745</h1>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
